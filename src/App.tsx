@@ -164,8 +164,8 @@ function Hero() {
           >
             <div className="relative z-10 rounded-[40px] overflow-hidden shadow-2xl">
               <img
-                src="https://picsum.photos/seed/hospital/800/1000"
-                alt="Mercy Mission Hospital"
+                src="https://lh3.googleusercontent.com/d/1jlTgXUBvcxhdjOW51NPrLu3LhXPh3HpV"
+                alt="Mercy Mission Hospital Building"
                 className="w-full aspect-[4/5] object-cover"
                 referrerPolicy="no-referrer"
               />
@@ -247,7 +247,7 @@ function About() {
             <div className="aspect-square relative flex items-center justify-center">
               <div className="absolute inset-0 bg-blue-100 rounded-full scale-90" />
               <img
-                src="https://picsum.photos/seed/mercy/800/800"
+                src="https://lh3.googleusercontent.com/d/1omw1fxii5tjP8S2gGT5TCdE5zNaRp4ne"
                 alt="Mercy Mission History"
                 className="w-[85%] aspect-square rounded-[40px] object-cover relative z-10 shadow-2xl"
                 referrerPolicy="no-referrer"
@@ -347,7 +347,7 @@ function Services() {
 function Stats() {
   return (
     <section className="py-20 bg-blue-800 relative overflow-hidden">
-      <div className="absolute inset-0 bg-[url('https://picsum.photos/seed/bg/1920/1080')] bg-cover bg-center opacity-10" />
+      <div className="absolute inset-0 bg-[url('https://lh3.googleusercontent.com/d/1ivBVqZEvhBlosEPM2S-lBULaEafp2HBw')] bg-cover bg-center opacity-10" />
       <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid grid-cols-2 md:grid-cols-4 gap-12 text-center text-white">
           {[
